@@ -1,0 +1,1 @@
+This game, should be my last game that I started in 2026, by many chances, it's possible to be released between January and Febraury, it's going to be inspirated from Spaceflight Simulator, but made from a... well basic Unity student, hope you see it in it's final version. It's going to be surely very fun - " Antonio (14/12/2026) "
